@@ -1,6 +1,6 @@
 # Inat_Images
 
-> **Want to try something new?** For new projects, we recommend [inatimgR](https://github.com/ghuertaramos/inatimgR), a new implementation of this workflow as an R package with an optional AI skill. It queries the iNaturalist API directly, downloads images from AWS Open Data by default, and adds candidate previews, observation quotas after filtering, individual photo license checks, an option to download all eligible photos per observation, and detailed download logs. See its [README](https://github.com/ghuertaramos/inatimgR#readme) and [usage guide](https://github.com/ghuertaramos/inatimgR/blob/main/vignettes/getting-started.md) for installation and examples.
+> **Want to try something new?** For new projects, I recommend [inatimgR](https://github.com/ghuertaramos/inatimgR), a new implementation of this workflow as an R package with an optional AI skill. It queries the iNaturalist API directly, downloads images from AWS Open Data by default, and adds candidate previews, observation quotas after filtering, individual photo license checks, an option to download all eligible photos per observation, and detailed download logs. See its [README](https://github.com/ghuertaramos/inatimgR#readme) and [usage guide](https://github.com/ghuertaramos/inatimgR/blob/main/vignettes/getting-started.md) for installation and examples.
 
 #### [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4725851.svg)](https://doi.org/10.5281/zenodo.4725851) 
 
